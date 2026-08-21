@@ -59,3 +59,15 @@ set a font and a short offset up to keep text clean and close.
     margin-top: -5px;
 
 }
+
+/*
+Setting up a class for lists to make them look simiar to the rest of the page.
+*/
+
+.list {
+
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+    margin-top: -10px;
+
+}
