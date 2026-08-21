@@ -1,6 +1,7 @@
 
 /* 
-Added an ID for the primary heading of the portfolio. Started playing around with the CSS box Model.
+Added an ID for the primary heading of the portfolio. 
+Playing around with the CSS Box Model.
 */
 
 #heading {
@@ -18,5 +19,20 @@ Added an ID for the primary heading of the portfolio. Started playing around wit
     padding: 2%;
 
     color:rgb(229, 169, 231)
+
+}
+
+/*
+set a class for the differnt topics in the portfolio.
+still playing with CSS Boxes, might have to walk the margin-top back.
+*/
+
+.title {
+
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+    font-size: 190%;
+
+    margin-top: 1%;
 
 }
