@@ -36,3 +36,16 @@ still playing with CSS Boxes, might have to walk the margin-top back.
     margin-top: 1%;
 
 }
+
+/*
+nothing complex, 
+set a font and a short offset up to keep text clean and close.
+*/
+
+.text {
+
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+    margin-top: -5px;
+
+}
